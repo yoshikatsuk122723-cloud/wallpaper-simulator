@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400">
+  <defs>
+    <pattern id="p3" width="60" height="60" patternUnits="userSpaceOnUse">
+      <rect width="60" height="60" fill="#eef2ff" />
+      <circle cx="30" cy="30" r="8" fill="#7c3aed" />
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#p3)" />
+</svg>
